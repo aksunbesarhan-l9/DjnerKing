@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="kk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DonerKing - Меню</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body >
+      <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <label tabindex="0" class="btn btn-ghost lg:hidden ">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+                    </svg>
+                </label>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="about.html">Біз туралы</a></li>
+                    <li><a href="products.html">Тауарлар</a></li>
+                    <li><a href="team.html">Команда</a></li>
+                    <li><a href="contact.html">Байланыс</a></li>
+                </ul>
+            </div>
+        <a href="#home" class="flex items-center gap-2 text-xl">
+            <img src="https://static.tildacdn.com/tild6564-3361-4431-b630-353561336465/photo.png" 
+                 alt="DonerKing logo" 
+                 style="width:150px; height:auto;">
+            <span>DonerKing</span>
+        </a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 ">
+                <li><a href="index.html" class="hover:bg-orange-500">Басты бет</a></li>
+                <li><a href="about.html" class="hover:bg-orange-500">Біз туралы</a></li>           
+                <li><a href="products.html" class="hover:bg-orange-500">Тауарлар</a></li>
+                <li><a href="team.html"  class="hover:bg-orange-500">Команда</a></li>
+                <li><a href="contact.html"  class="hover:bg-orange-500">Байланыс</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+        <div class="fixed top-5 right-5 w-80 ">
+  <div class="dropdown dropdown-end">
+    <div tabindex="0" class="btn btn-ghost btn-circle">
+      <div class="indicator">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.293 2.293a1 1 0 00.707 1.707H17m-10 0a1 1 0 100 2h10a1 1 0 100-2m-10 0h10" />
+        </svg>
+        <span class="badge badge-sm indicator-item" id="cart-count">0</span>
+      </div>
+    </div>
+    <div tabindex="0" class="mt-3 card card-compact dropdown-content w-80 bg-base-100 shadow">
+      <div class="card-body">
+        <span class="font-bold text-lg" id="cart-title">Корзина бос</span>
+        <div id="cart-items" class="text-sm text-gray-500"></div>
+        <span class="text-info font-semibold" id="cart-total"></span>
+        <div class="card-actions">
+          <button class="btn btn-sm bg-orange-500 w-full" id="order-btn" disabled>Тапсырыс беру</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+    </div>
+    <div class="text-3xl font-bold mb-6 text-center text-orange-500">
+      <h1>Быздын Меню</h1>
+    </div>
+<div class="">
+  <h2 class="text-3xl font-bold mb-6 text-center" style="margin-top: 60px;">Донер</h2>
+
+
+  <div class="relative">
+    <div id="product-carousel" class="flex overflow-x-hidden scroll-smooth">
+      
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.WtNc4JTkbNyiBj5i4WZOIAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Донер" class="rounded-xl">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Тауық донері</h2>
+          <p>Ыстық, дәмді, тоқ қылатын донерлер!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="1500">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://cdn.imgbin.com/10/9/22/imgbin-shawarma-french-fries-pizza-doner-kebab-street-food-kebab-taco-fries-and-coca-cola-can-FD5SwZ5efEr45LQRmAfaFVzYz.jpg" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Аралас етты донер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse1.explicit.bing.net/th/id/OIP.iTWXfFPKSyIcyGQbt5jhlwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Батон донер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://imageproxy.wolt.com/menu/menu-images/63bffe3f18e44f2eb919d73e/62fdbc72-09c2-11ee-878f-86f3687d9b18_f19eadde_9f36_11ed_9c2b_8610a80af784_5c6a3256.jpeg" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Вегетариандық донер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://th.bing.com/th/id/R.c9ea5cdf7026a5637e7a8e749022c44b?rik=iiJhtzgcLwfF6w&riu=http%3a%2f%2fcdn.newsapi.com.au%2fimage%2fv1%2f7566a3beb34970e2c461f2af5e4ce58a%3fwidth%3d650&ehk=rmDnTi5iHJBoms3E1zncIduszXQbjLD7dTWyGebViDw%3d&risl=&pid=ImgRaw&r=0" alt="Бургер" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Улкен порциялы донер</h2>
+          <p>Әр қабаты – дәмнің жаңа әлемі!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="2000">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://thebest.kz/assets/images/menu/zakuski/doner/yarim_ekmek_doner.jpg" alt="Донер" class="rounded-xl">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Турык донері</h2>
+          <p>Ыстық, дәмді, тоқ қылатын донерлер!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Донер" data-price="1500">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://grizly.club/uploads/posts/2022-12/thumbs/1670987426_grizly-club-p-doner-png-35.jpg" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Нагетс донер</h2>
+          <p>KFC дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Түрік донері" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+    <button id="prev-btn" class="btn btn-circle absolute top-1/2 -left-4 transform -translate-y-1/2">❮</button>
+    <button id="next-btn" class="btn btn-circle absolute top-1/2 -right-4 transform -translate-y-1/2">❯</button>
+  </div>
+</div>
+
+
+<div class="">
+  <h2 class="text-3xl font-bold mb-6 text-center" style="margin-top: 60px;">Бургер</h2>
+
+
+  <div class="relative">
+    <div id="product-carousel" class="flex overflow-x-hidden scroll-smooth">
+      
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://th.bing.com/th/id/OIP.8-dBNITfOVpetSmOZSZSkQHaE7?w=261&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Донер" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Тауық бургер</h2>
+          <p>Ыстық, дәмді, тоқ қылатын донерлер!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Бургер" data-price="1500">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.KPlO1HvJT-XTjsIiqCelDgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Ащы бургер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Бургер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="data:image/webp;base64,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" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Дабл бургер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Бургер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.W13YuhGC5u9F3ht55fG7pAHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Түрік донері" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Гигант бургер</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Бургер" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://pp.userapi.com/c844616/v844616350/1fd86c/mthMJDz2F78.jpg" alt="Бургер" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Классикалык Бургер</h2>
+          <p>Әр қабаты – дәмнің жаңа әлемі!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Бургер" data-price="2000">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+
+
+
+    <button id="prev-btn" class="btn btn-circle absolute top-1/2 -left-4 transform -translate-y-1/2">❮</button>
+    <button id="next-btn" class="btn btn-circle absolute top-1/2 -right-4 transform -translate-y-1/2">❯</button>
+  </div>
+</div>
+
+<div class="">
+  <h2 class="text-3xl font-bold mb-6 text-center" style="margin-top: 60px;">Пицца</h2>
+
+
+  <div class="relative">
+    <div id="product-carousel" class="flex overflow-x-hidden scroll-smooth">
+      
+
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://image.freepik.com/free-photo/isolated-mexican-pizza-with-salami-jalapeno_219193-8198.jpg" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Ащы пицца</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Пицца" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://img.freepik.com/premium-photo/free-photo-full-pizza-white-background_1000823-252105.jpg" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Дабл пицца</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Пицца" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+            <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.FZ4Niu3RiuI38IVm-oMC0AHaFj?w=768&h=576&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Гигант пицца</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name=" Пицца" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://thumbs.dreamstime.com/b/pepperoni-pizza-sausage-cheese-mozzarella-olives-bas-basil-studio-photo-69189228.jpg" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Классикалык пицца</h2>
+          <p>Әр қабаты – дәмнің жаңа әлемі!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Пицца" data-price="2000">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://thumbs.dreamstime.com/b/pepperoni-pizza-bell-pepper-salami-closeup-196767078.jpg" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Италяндык пицца</h2>
+          <p>Ыстық, дәмді, тоқ қылатын донерлер!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name="Пицца " data-price="1500">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl w-80 flex-shrink-0 mx-2">
+        <figure class="px-4 pt-4">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.qu6qMNYad73AqRh7U8VK7wHaEa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Пицца" class="rounded-xl" style="height: 250px;">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Вегетариандық пицца</h2>
+          <p>Түркияның дәмі – Алматының дәл ортасында!</p>
+          <button class="btn btn-sm bg-orange-500 add-to-cart mt-2" data-name=" Пицца" data-price="1800">
+            Корзинаға қосу
+          </button>
+        </div>
+      </div>
+
+
+    <button id="prev-btn" class="btn btn-circle absolute top-1/2 -left-4 transform -translate-y-1/2">❮</button>
+    <button id="next-btn" class="btn btn-circle absolute top-1/2 -right-4 transform -translate-y-1/2">❯</button>
+  </div>
+</div>
+
+
+
+
+
+<script>
+const carousel = document.getElementById('product-carousel');
+const prevBtn = document.getElementById('prev-btn');
+const nextBtn = document.getElementById('next-btn');
+
+
+nextBtn.addEventListener('click', () => {
+  carousel.scrollBy({ left: 300, behavior: 'smooth' });
+});
+prevBtn.addEventListener('click', () => {
+  carousel.scrollBy({ left: -300, behavior: 'smooth' });
+});
+
+
+
+
+const cart = [];
+const cartCount = document.getElementById('cart-count');
+const cartItems = document.getElementById('cart-items');
+const cartTotal = document.getElementById('cart-total');
+const orderBtn = document.getElementById('order-btn');
+const cartTitle = document.getElementById('cart-title');
+
+document.querySelectorAll('.add-to-cart').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const name = btn.dataset.name;
+    const price = parseInt(btn.dataset.price);
+    cart.push({ name, price });
+    updateCart();
+  });
+});
+
+function updateCart() {
+  cartCount.textContent = cart.length;
+  cartItems.innerHTML = cart.map(item => `<div>${item.name} — ${item.price} ₸</div>`).join('');
+  const total = cart.reduce((sum, i) => sum + i.price, 0);
+  cartTotal.textContent = `Жалпы: ${total} ₸`;
+  if (cart.length > 0) {
+    cartTitle.textContent = "Сіздің тапсырысыңыз:";
+    orderBtn.disabled = false;
+  } else {
+    cartTitle.textContent = "Корзина бос";
+    orderBtn.disabled = true;
+  }
+}
+
+orderBtn.addEventListener('click', () => {
+  alert("✅ Тапсырысыңыз қабылданды! Рақмет ❤️");
+  cart.length = 0;
+  updateCart();
+});
+</script>
+<footer class="footer p-10 bg-black text-white" style="margin-top: 50px;">
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Компания туралы</h6>
+    <a class="link link-hover">О компании</a>
+    <a class="link link-hover">Новости</a>
+    <a class="link link-hover">Наше качество</a>
+    <a class="link link-hover">Контакты</a>
+    <a class="link link-hover">Услуги</a>
+    <a class="link link-hover">Рестораны</a>
+    <a class="link link-hover">Оставить отзыв</a>
+    <a class="link link-hover">Карьера</a>
+  </nav>
+
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Меню</h6>
+    <a class="link link-hover">Новинки</a>
+    <a class="link link-hover">Бургеры</a>
+    <a class="link link-hover">Combo</a>
+    <a class="link link-hover">Закуски</a>
+    <a class="link link-hover">Соусы</a>
+    <a class="link link-hover">Горячие напитки</a>
+    <a class="link link-hover">Холодные напитки</a>
+    <a class="link link-hover">Десерты</a>
+  </nav>
+
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Бізбен байланыс</h6>
+    <a class="link link-hover">Instagram</a>
+    <a class="link link-hover">Facebook</a>
+    <a class="link link-hover">WhatsApp</a>
+    <a class="link link-hover">Telegram</a>
+    <a class="link link-hover">TikTok</a>
+  </nav>
+
+  <div>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">DonerKing 🌯</h6>
+    <p class="max-w-xs">
+      🌯 DonerKing — Алматыдағы ең дәмді донер мен бургерлер желісі.
+      Біз сапалы, жаңа ингредиенттер мен жылдам сервисті ұсынамыз!
+    </p>
+    <p class="mt-4 text-sm text-gray-400">© 2024 DonerKing. Барлық құқықтар қорғалған.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+

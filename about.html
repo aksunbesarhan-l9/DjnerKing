@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="kk" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DonerKing - Біз туралы</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+   <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <label tabindex="0" class="btn btn-ghost lg:hidden ">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+                    </svg>
+                </label>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="about.html">Біз туралы</a></li>
+                    <li><a href="products.html">Тауарлар</a></li>
+                    <li><a href="team.html">Команда</a></li>
+                    <li><a href="contact.html">Байланыс</a></li>
+                </ul>
+            </div>
+        <a href="#home" class="flex items-center gap-2 text-xl">
+            <img src="https://static.tildacdn.com/tild6564-3361-4431-b630-353561336465/photo.png" 
+                 alt="DonerKing logo" 
+                 style="width:150px; height:auto;">
+            <span>DonerKing</span>
+        </a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 ">
+                <li><a href="index.html" class="hover:bg-orange-500">Басты бет</a></li>
+                <li><a href="about.html" class="hover:bg-orange-500">Біз туралы</a></li>           
+                <li><a href="products.html" class="hover:bg-orange-500">Тауарлар</a></li>
+                <li><a href="team.html"  class="hover:bg-orange-500">Команда</a></li>
+                <li><a href="contact.html"  class="hover:bg-orange-500">Байланыс</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <a class="btn bg-orange-500">Тапсырыс беру</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class=" bg-orange-500 hero min-h-[50vh] hero-gradient-bg-orange-500 ">
+        <div class="hero-content text-center text-white">
+            <div class="max-w-3xl">
+                <h1 class="text-6xl font-bold mb-6">Біз туралы</h1>
+                <p class="text-xl">DonerKing — Алматыдағы ең дәмді донерлерді ұсынатын компания. 2019 жылдан бері сіздерге қызмет етеміз!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- БІЗДІҢ ТАРИХ -->
+    <div class="container mx-auto px-4 py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <div class="bg-orange-200 rounded-2xl w-full h-96 flex items-center justify-center text-9xl"><img src="https://soutsar.ru/800/600/https/static.tildacdn.com/tild3430-6238-4734-b363-666636353830/Izgotovlenie_vyvesok.jpeg" alt=""></div>
+            </div>
+            <div class="fade-in">
+                <div class="badge badge-primary badge-lg mb-4">Біздің тарих</div>
+                <h2 class="text-4xl font-bold mb-6">2019 жылдан бастап сіздерге қызмет етеміз</h2>
+                <p class="text-lg mb-4">DonerKing компаниясы 2019 жылы Алматыда кішкентай донер нүктесі ретінде құрылды. Біздің мақсатымыз — қалаға ең дәмді және сапалы донерлерді әкелу.</p>
+                <p class="text-lg mb-4">Қазір біз Алматының әр түкпірінде 15 нүктемен жұмыс істейміз және күнделікті 1000+ клиентке қызмет көрсетеміз.</p>
+                <p class="text-lg">Біздің табысымыздың құпиясы қарапайым — таза өнімдер, дәстүрлі рецепттер және клиентке құрмет!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ҚҰНДЫЛЫҚТАР -->
+    <div class="bg-base-200 py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-5xl font-bold text-center mb-4">Біздің ерекшелыгымыз</h2>
+            <p class="text-center text-lg mb-16">Не үшін клиенттер бізді таңдайды</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-10 pt-10"><div class="text-7xl"><img src="https://tse1.mm.bing.net/th/id/OIP.6B9hqD0r-bHbAD-sfrhSvwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" style="height: 190px; width: 200px;"></div></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Сапа</h2>
+                        <p>Тек таза және сапалы өнімдерді қолданамыз. Әр ингредиент мұқият таңдалады.</p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-10 pt-10"><div class="text-7xl"><img src="https://th.bing.com/th/id/R.e043b694618d1b838cdc08df35ccc864?rik=jI9vfegqQ8KLkQ&riu=http%3a%2f%2fs1.iconbird.com%2fico%2f2013%2f12%2f505%2fw450h4001385925290Love.png&ehk=rbOPsiCIlEf4O1CeoEjRyIJb0zOaj6enP51TkKHH1Bs%3d&risl=&pid=ImgRaw&r=0" alt="" style="height: 190px; width: 200px;"></div></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Сүйіспеншілік</h2>
+                        <p>Әр донерді махаббатпен және қамқорлықпен жасаймыз. Бұл біздің ісіміз!</p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-10 pt-10"><div class="text-7xl"><img src="https://tse3.mm.bing.net/th/id/OIP.VUfkzOGVtzkKVKK1k-KliQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" style="height: 190px; width: 200px;"></div></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Жылдамдық</h2>
+                        <p>Сіздің уақытыңызды бағалаймыз. Тез әрі сапалы қызмет көрсету — басты міндетіміз.</p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl">
+                    <figure class="px-10 pt-10"><div class="text-7xl"><img src="https://vsememy.ru/kartinki/wp-content/uploads/2023/05/1674122105_papik-pro-p-pozhatie-ruk-risunok-24.png" alt="" style="height: 190px; width: 200px;"></div></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Адалдық</h2>
+                        <p>Клиенттермен ашық және адал байланыс орнатамыз. Сенім — біздің негізіміз.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТАТИСТИКА -->
+    <div class="container mx-auto px-4 py-20">
+        <h2 class="text-5xl font-bold text-center mb-16">Біздын корсеткыш</h2>
+        <div class="stats stats-vertical lg:stats-horizontal shadow w-full">
+            <div class="stat"><div class="stat-figure text-5xl">🏪</div><div class="stat-title">Алматыда</div><div class="stat-value text-primary">15</div><div class="stat-desc">Нүктелер</div></div>
+            <div class="stat"><div class="stat-figure text-5xl"><img src="https://tse4.mm.bing.net/th/id/OIP.kueZfO09838KYPXoTReMCwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" style="height: 80px;"></div><div class="stat-title">Командада</div><div class="stat-value text-secondary">120+</div><div class="stat-desc">Қызметкерлер</div></div>
+            <div class="stat"><div class="stat-figure text-5xl">😋</div><div class="stat-title">Қанағаттанған</div><div class="stat-value text-accent">50,000+</div><div class="stat-desc">Клиенттер</div></div>
+            <div class="stat"><div class="stat-figure text-5xl">🌯</div><div class="stat-title">Донерлер</div><div class="stat-value text-warning">1M+</div><div class="stat-desc">Сатылды</div></div>
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+<footer class="footer p-10 bg-black text-white">
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Компания туралы</h6>
+    <a class="link link-hover">О компании</a>
+    <a class="link link-hover">Новости</a>
+    <a class="link link-hover">Наше качество</a>
+    <a class="link link-hover">Контакты</a>
+    <a class="link link-hover">Услуги</a>
+    <a class="link link-hover">Рестораны</a>
+    <a class="link link-hover">Оставить отзыв</a>
+    <a class="link link-hover">Карьера</a>
+  </nav>
+
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Меню</h6>
+    <a class="link link-hover">Новинки</a>
+    <a class="link link-hover">Бургеры</a>
+    <a class="link link-hover">Combo</a>
+    <a class="link link-hover">Закуски</a>
+    <a class="link link-hover">Соусы</a>
+    <a class="link link-hover">Горячие напитки</a>
+    <a class="link link-hover">Холодные напитки</a>
+    <a class="link link-hover">Десерты</a>
+  </nav>
+
+  <nav>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">Бізбен байланыс</h6>
+    <a class="link link-hover">Instagram</a>
+    <a class="link link-hover">Facebook</a>
+    <a class="link link-hover">WhatsApp</a>
+    <a class="link link-hover">Telegram</a>
+    <a class="link link-hover">TikTok</a>
+  </nav>
+
+  <div>
+    <h6 class="footer-title text-lg mb-3 text-gray-300">DonerKing 🌯</h6>
+    <p class="max-w-xs">
+      🌯 DonerKing — Алматыдағы ең дәмді донер мен бургерлер желісі.
+      Біз сапалы, жаңа ингредиенттер мен жылдам сервисті ұсынамыз!
+    </p>
+    <p class="mt-4 text-sm text-gray-400">© 2024 DonerKing. Барлық құқықтар қорғалған.</p>
+  </div>
+</footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+</body>
+</html>
+
+
